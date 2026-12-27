@@ -1,15 +1,13 @@
 <div align="center">
-  <img src="assets/header-banner.svg" alt="Thisum XXX — Independent Android Developer Banner" width="100%" />
+  <img src="assets/header-banner.svg" alt="Thisum XXX — PC & Mobile App Developer Animated Banner" width="100%" />
 </div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Location-Sri%20Lanka%20%F0%9F%87%B1%F0%9F%87%B0-080F1E?style=for-the-badge&labelColor=020409&color=1D4ED8" alt="Sri Lanka" />
-  <img src="https://img.shields.io/badge/Focus-Android%20%26%20Mobile%20Systems-080F1E?style=for-the-badge&labelColor=020409&color=2563EB" alt="Android Systems" />
-  <a href="https://github.com/Noname24-bot/WaveLock/releases/latest">
-    <img src="https://img.shields.io/github/v/release/Noname24-bot/WaveLock?label=WaveLock&style=for-the-badge&labelColor=020409&color=1D4ED8" alt="WaveLock Latest Release" />
-  </a>
+  <img src="https://img.shields.io/badge/Developer-Thisum%20XXX-080F1E?style=for-the-badge&labelColor=020409&color=1D4ED8" alt="Thisum XXX" />
+  <img src="https://img.shields.io/badge/Platforms-PC%20%26%20Mobile-080F1E?style=for-the-badge&labelColor=020409&color=2563EB" alt="PC and Mobile" />
+  <img src="https://img.shields.io/badge/Location-Sri%20Lanka%20%F0%9F%87%B1%F0%9F%87%B0-080F1E?style=for-the-badge&labelColor=020409&color=1E40AF" alt="Sri Lanka" />
   <a href="https://wa.me/94720676810">
-    <img src="https://img.shields.io/badge/WhatsApp-0720676810-080F1E?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=020409&color=16A34A" alt="WhatsApp Contact" />
+    <img src="https://img.shields.io/badge/WhatsApp-0720676810-080F1E?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=020409&color=16A34A" alt="WhatsApp 0720676810" />
   </a>
 </p>
 
@@ -17,53 +15,58 @@
 
 ### 👋 About Me
 
-Hi, I'm **Thisum XXX** (`@Noname24-bot`) — an independent **Android & Mobile Systems Developer** based in **Sri Lanka**.  
-I focus on building fast, clean, zero-ad Android applications that solve real everyday problems — from low-level cellular band control and live network diagnostics to smooth Jetpack Compose interfaces.
-
-- 📱 **Building:** [**WaveLock**](https://github.com/Noname24-bot/WaveLock) — a 100% free 4G LTE / 5G Smart Auto Band-Lock & Signal Stabilizer engineered specifically for Sri Lankan networks (**Dialog, SLT-Mobitel, Hutch & Airtel**).
-- ⚙️ **Specializing in:** Kotlin, Jetpack Compose, Android Telephony / Radio HAL, Shizuku privileged services, and direct In-App OTA updates.
-- 🎯 **Philosophy:** Clean engineering, minimal dark aesthetics, zero bloat, and practical free tools for the community.
+Hi, I'm **Thisum XXX** — an independent **PC & Mobile Software Developer** from **Sri Lanka**.  
+I design and engineer fast, clean, practical software across **Desktop (Windows / PC)** and **Mobile (Android)** platforms — focusing on high-performance utilities, sleek dark interfaces, system-level tools, and zero-bloat user experiences.
 
 ---
 
-### 🚀 Featured Project
+### ⚡ What I Build
 
 <table>
   <tr>
-    <td width="92" align="center">
-      <img src="https://raw.githubusercontent.com/Noname24-bot/WaveLock/main/app/src/main/res/drawable-nodpi/wavelock_logo.png" width="72" alt="WaveLock Logo" />
+    <td width="50%" valign="top">
+      <h4>💻 PC &amp; Desktop Applications</h4>
+      <ul>
+        <li>Fast, lightweight Windows desktop tools &amp; utilities</li>
+        <li>Modern dark-mode desktop interfaces &amp; dashboards</li>
+        <li>Automation workflows, system helpers &amp; productivity apps</li>
+        <li>Direct standalone builds with clean self-updating flows</li>
+      </ul>
     </td>
-    <td>
-      <h3><a href="https://github.com/Noname24-bot/WaveLock">WaveLock — Free 4G LTE &amp; 5G Smart Band Lock</a></h3>
-      <p>Stop random tower drops, cut gaming ping, and stay locked on your fastest 4G/5G band across <strong>Dialog</strong>, <strong>SLT-Mobitel</strong>, <strong>Hutch</strong>, and <strong>Airtel</strong> — no root, no ads, 100% free forever.</p>
-      <p>
-        <a href="https://github.com/Noname24-bot/WaveLock/releases/latest"><strong>⬇️ Download Latest Free APK</strong></a>
-        &nbsp;·&nbsp;
-        <a href="https://github.com/Noname24-bot/WaveLock"><strong>📂 Source Code</strong></a>
-      </p>
-      <p>
-        <img src="https://img.shields.io/github/v/release/Noname24-bot/WaveLock?style=flat-square&color=1D4ED8&label=Latest" alt="Latest Release" />
-        <img src="https://img.shields.io/github/downloads/Noname24-bot/WaveLock/total?style=flat-square&color=2563EB&label=Downloads" alt="Total Downloads" />
-        <img src="https://img.shields.io/badge/Android-8.0%20--%2017-1D4ED8?style=flat-square" alt="Android 8 to 17" />
-        <img src="https://img.shields.io/badge/Kotlin-Jetpack%20Compose-1E40AF?style=flat-square" alt="Kotlin Jetpack Compose" />
-      </p>
+    <td width="50%" valign="top">
+      <h4>📱 Mobile Applications (Android)</h4>
+      <ul>
+        <li>Native Android apps engineered with Kotlin &amp; Jetpack Compose</li>
+        <li>Network, hardware &amp; system utility apps with smooth 60/120fps UI</li>
+        <li>In-App OTA updates, background services &amp; Quick Settings integrations</li>
+        <li>Broad Android 8–17 compatibility across all major brands</li>
+      </ul>
     </td>
   </tr>
 </table>
 
 ---
 
-### 🛠️ Tech Stack & Toolkit
+### 🛠️ Tech Stack & Engineering Toolkit
 
 <p>
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
   <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
   <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=020409" alt="Android" />
+  <img src="https://img.shields.io/badge/Windows%20PC-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows PC" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white" alt="Gradle" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
 </p>
+
+---
+
+### 📦 Projects & Releases
+
+Check out my **pinned repositories & Releases below** to explore and download my latest **PC & Mobile apps** — new desktop utilities, mobile tools, and open releases are actively in development.
 
 ---
 
@@ -74,4 +77,3 @@ I focus on building fast, clean, zero-ad Android applications that solve real ev
 | **Developer** | **Thisum XXX** |
 | **Phone / Call** | [`0720676810`](tel:0720676810) |
 | **WhatsApp** | [Message on WhatsApp (`+94 72 067 6810`)](https://wa.me/94720676810) |
-| **GitHub** | [@Noname24-bot](https://github.com/Noname24-bot) |
