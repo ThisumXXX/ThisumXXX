@@ -15,7 +15,7 @@
 
 ### 👋 About Me
 
-Hi, I'm **Thisum XXX** — an independent **PC & Mobile Software Developer** from **Sri Lanka**.  
+Hi, I'm **K.A.D Thamara Thisum** — an independent **PC & Mobile Software Developer** from **Sri Lanka**.  
 I design and engineer fast, clean, practical software across **Desktop (Windows / PC)** and **Mobile (Android)** platforms — focusing on high-performance utilities, sleek dark interfaces, system-level tools, and zero-bloat user experiences.
 
 ---
